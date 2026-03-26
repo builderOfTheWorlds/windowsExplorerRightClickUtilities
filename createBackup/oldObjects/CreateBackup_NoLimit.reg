@@ -1,0 +1,9 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\CreateBackup]
+@="Create Backup"
+"Icon"="C:\\Windows\\System32\\imageres.dll,-87"
+"AppliesTo"=""
+
+[HKEY_CLASSES_ROOT\*\shell\CreateBackup\command]
+@="wscript.exe \"C:\\Users\\mkehoe\\AppData\\Local\\BackupScript\\backup_file.vbs\" \"%1\""

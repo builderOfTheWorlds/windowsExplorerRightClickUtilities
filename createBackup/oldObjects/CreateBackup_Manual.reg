@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\CreateBackup]
+@="Create Backup"
+"Icon"="C:\\Windows\\System32\\imageres.dll,-87"
+
+[HKEY_CLASSES_ROOT\*\shell\CreateBackup\command]
+@="powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command \"$file = '%1'; $date = (Get-Date).ToString('MMddyy'); $backup = $file + '.bkp_' + $date; Copy-Item -Path $file -Destination $backup -Force\""

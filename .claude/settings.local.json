@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/python.exe \"C:/Users/Administrator/PycharmProjects/projectManager/claudeBackupUtility/.claude/hooks/log_session.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

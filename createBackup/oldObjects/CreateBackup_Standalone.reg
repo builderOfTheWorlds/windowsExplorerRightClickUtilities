@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\CreateBackup]
+@="Create Backup"
+"Icon"="C:\\Windows\\System32\\imageres.dll,-87"
+
+[HKEY_CLASSES_ROOT\*\shell\CreateBackup\command]
+@="powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command \"$path = '%1'; $date = (Get-Date).ToString('MMddyy'); $backup = $path + '.bkp_' + $date; if (Test-Path -LiteralPath $path -PathType Container) { Copy-Item -Path $path -Destination $backup -Recurse -Force } else { Copy-Item -Path $path -Destination $backup -Force }\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\CreateBackup]
+@="Create Backup"
+"Icon"="C:\\Windows\\System32\\imageres.dll,-87"
+
+[HKEY_CLASSES_ROOT\Directory\shell\CreateBackup\command]
+@="powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command \"$path = '%1'; $date = (Get-Date).ToString('MMddyy'); $backup = $path + '.bkp_' + $date; if (Test-Path -LiteralPath $path -PathType Container) { Copy-Item -Path $path -Destination $backup -Recurse -Force } else { Copy-Item -Path $path -Destination $backup -Force }\""
